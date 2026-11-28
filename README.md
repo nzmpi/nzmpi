@@ -6,6 +6,7 @@ I am an ex-physicist (Ph.D. in high energy physics), but I moved to web3 develop
 
 Feel free to check some of my repos:
   - [Wallto](https://github.com/nzmpi/Wallto) — Non-custodial Android wallet for EVM chains.
+  - [NAR](https://github.com/nzmpi/NAR) — Stablecoin deposit vaults, a ledger, and settlement and withdrawal workflows for a private group.
   - [BTConEVM](https://github.com/nzmpi/BTConEVM) — Implementation of Bitcoin using only Solidity (and Yul).
   - [StAdds](https://github.com/nzmpi/StAdds) — Project for creating and retrieving a stealth address.
   - [TornadoHook](https://github.com/nzmpi/tornadoHook) — A Tornado Cash implementation as a Uniswap v4 hook.
