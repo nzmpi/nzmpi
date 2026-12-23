@@ -8,6 +8,8 @@ Feel free to check some of my repos:
   - [Wallto](https://github.com/nzmpi/Wallto) — Non-custodial Android wallet for EVM chains.
   - [NAR](https://github.com/nzmpi/NAR) — Stablecoin deposit vaults, a ledger, and settlement and withdrawal workflows for a private group.
   - [LenSym](https://github.com/nzmpi/LenSym) — Deterministic Monte Carlo stress simulator for Aave v3-style and Morpho Blue lending protocols.
+  - [Aigent](https://github.com/nzmpi/Aigent) — Immutable on-chain accounts that cap what AI agents can pay in USDC or ETH.
+  - [BTConEVM](https://github.com/nzmpi/BTConEVM) — Implementation of Bitcoin using only Solidity (and Yul).
   - [BTConEVM](https://github.com/nzmpi/BTConEVM) — Implementation of Bitcoin using only Solidity (and Yul).
   - [StAdds](https://github.com/nzmpi/StAdds) — Project for creating and retrieving a stealth address.
   - [TornadoHook](https://github.com/nzmpi/tornadoHook) — A Tornado Cash implementation as a Uniswap v4 hook.
